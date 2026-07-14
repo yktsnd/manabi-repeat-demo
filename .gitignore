@@ -1,0 +1,16 @@
+# Local configuration and secrets
+.env
+.env.*
+
+# Local tooling and generated files
+node_modules/
+.vercel/
+.netlify/
+.codex-private/
+.codex-inspection/
+coverage/
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
